@@ -8,7 +8,6 @@ DB_PATH = Path(__file__).resolve().parent / "student.db"
 import streamlit as st
 import os
 import sqlite3
-from google import genai
 
 # Configure API key
 from google import genai
